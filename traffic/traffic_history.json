@@ -161,6 +161,10 @@
     "2026-11-29": {
       "count": 18,
       "uniques": 12
+    },
+    "2026-11-30": {
+      "count": 9,
+      "uniques": 7
     }
   },
   "daily_views": {
@@ -287,15 +291,19 @@
     "2026-11-29": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-11-30": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "first_recorded": "2026-09-23T14:03:02.551129+00:00",
   "forks": 0,
-  "last_updated": "2026-11-30T06:21:12.722326+00:00",
+  "last_updated": "2026-12-01T14:25:47.483166+00:00",
   "open_issues": 0,
   "referrers": {
     "github.com": {
-      "count": 3,
+      "count": 2,
       "uniques": 1
     }
   },
