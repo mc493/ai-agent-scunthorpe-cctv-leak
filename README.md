@@ -479,6 +479,19 @@ In September 2026, this postmortem and demonstration harness were submitted for 
 
 ---
 
+## Production Evolution: Composable Agent Defense Stack
+
+The architectural lessons documented in this postmortem (identity before intent, fail-closed policy loading, canonical boundary isolation, and keeping real credentials outside untrusted agent processes) evolved into standalone, production-ready security primitives:
+
+| Layer | Repository | Scope |
+| :--- | :--- | :--- |
+| **Origin Incident Postmortem** | **`ai-agent-scunthorpe-cctv-leak`** *(this repo)* | AppSec case study on lexical collisions, BOLA, and modality-decoupled ingress |
+| **Inbound MCP Tool Gate** | [`mcp-temporal-guard`](https://github.com/mc493/mcp-temporal-guard) | Zero-dependency Python MCP guard: fail-closed policy loader, canonical path jail, SQLite FOTL temporal rules with proofs, and offline audit replay |
+| **Outbound Egress Gate** | [`agent-egress-proxy`](https://github.com/mc493/agent-egress-proxy) | Default-deny HTTP/HTTPS egress proxy with host-side secret injection, anti-302 redirect protection, and SSRF hardening |
+| **Kernel Defense Toolkit** | [`kshield`](https://github.com/mc493/kshield) | Zero-downtime Linux kernel compensating controls and tamper-evident WORM audit attestation |
+
+---
+
 ## Engineering & Maintainers
 
 * **Lead Author & Systems Architect:** [@mc493](https://github.com/mc493) — AppSec Postmortem, Software-Defined Ingress Architecture & Zero-Trust Gate Design.
