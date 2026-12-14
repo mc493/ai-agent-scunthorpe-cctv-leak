@@ -1,7 +1,7 @@
 # 360° Repository Traffic & Telemetry History
 
 > **Repository:** [`mc493/ai-agent-scunthorpe-cctv-leak`](https://github.com/mc493/ai-agent-scunthorpe-cctv-leak)  
-> **Last Updated:** `2026-12-13T11:48:23.103417+00:00` (UTC)  
+> **Last Updated:** `2026-12-14T12:34:29.594181+00:00` (UTC)  
 > **Archival Engine:** Automated Continuous Time-Series Ledger (Defeats GitHub 14-Day Cliff)
 
 ---
@@ -10,9 +10,9 @@
 
 | Metric | Total / Status | Description |
 | :--- | :---: | :--- |
-| **Live Badge Hits** | `117` | Public visual hits via `hits.sh` web beacon |
-| **Total Page Views** | `53` | Cumulative page views tracked via GitHub API |
-| **Total Git Clones** | `532` | Cumulative repository clones via CLI |
+| **Live Badge Hits** | `120` | Public visual hits via `hits.sh` web beacon |
+| **Total Page Views** | `61` | Cumulative page views tracked via GitHub API |
+| **Total Git Clones** | `565` | Cumulative repository clones via CLI |
 | **Stargazers** | `0` | Total GitHub stars |
 | **Forks** | `0` | Total repository forks |
 | **Watchers** | `0` | Total subscribers |
@@ -23,6 +23,8 @@
 
 | Date | Web Beacon Hits | GitHub Views (Total) | GitHub Views (Unique) | Git Clones |
 | :---: | :---: | :---: | :---: | :---: |
+| `2026-12-13` | 3 | 8 | 1 | 17 |
+| `2026-12-12` | - | 0 | 0 | 16 |
 | `2026-12-11` | - | 0 | 0 | 3 |
 | `2026-12-10` | - | 0 | 0 | 31 |
 | `2026-12-09` | - | 0 | 0 | 4 |
@@ -95,7 +97,7 @@
 
 | Referrer | Views (Total) | Visitors (Unique) |
 | :--- | :---: | :---: |
-| **github.com** | 1 | 1 |
+| **github.com** | 2 | 1 |
 
 ---
 
