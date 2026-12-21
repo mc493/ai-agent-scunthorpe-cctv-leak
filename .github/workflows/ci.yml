@@ -15,15 +15,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
-      - name: Run Validation Suite
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Run Validation Suite (Fail-Closed)
+        env:
+          PYTHONDONTWRITEBYTECODE: "1"
         run: |
-          if [ -f "tests/run_tests.sh" ]; then
-            bash tests/run_tests.sh
-          elif [ -f "setup.py" ] || [ -f "pyproject.toml" ] || [ -d "tests" ]; then
-            python3 -m unittest discover -s tests -v 2>/dev/null || true
-          else
-            find . -name "*.sh" -exec bash -n {} + 2>/dev/null || true
-            find . -name "*.py" -exec python3 -m py_compile {} + 2>/dev/null || true
-          fi
+          set -euo pipefail
+          python3 -m compileall -q examples/ scripts/
+          python3 -m json.tool traffic/traffic_history.json > /dev/null
